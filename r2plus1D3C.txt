@@ -1,0 +1,77 @@
+Using device: cuda
+Classes: ['Fighting', 'Normal', 'Shooting']
+Train samples: 300
+Test samples : 78
+Epoch 1/40 | TrainAcc: 0.4767 | Loss: 1.0063 | ValAcc: 0.6333 | F1: 0.5085 | Time: 61.9s
+✓ Best model saved (F1: 0.5085)
+
+Tensor Stats: -1.8607940673828125 2.873647928237915 0.5846173167228699
+Epoch 2/40 | TrainAcc: 0.6600 | Loss: 0.9540 | ValAcc: 0.7667 | F1: 0.7469 | Time: 61.9s
+✓ Best model saved (F1: 0.7469)
+Epoch 3/40 | TrainAcc: 0.7367 | Loss: 1.0056 | ValAcc: 0.6667 | F1: 0.6627 | Time: 62.0s
+Epoch 4/40 | TrainAcc: 0.7533 | Loss: 1.5798 | ValAcc: 0.7333 | F1: 0.7259 | Time: 62.1s
+Epoch 5/40 | TrainAcc: 0.7700 | Loss: 1.6654 | ValAcc: 0.7000 | F1: 0.6889 | Time: 62.1s
+Epoch 6/40 | TrainAcc: 0.7733 | Loss: 1.8407 | ValAcc: 0.7333 | F1: 0.7423 | Time: 62.0s
+Epoch 7/40 | TrainAcc: 0.8200 | Loss: 1.4562 | ValAcc: 0.8667 | F1: 0.8664 | Time: 62.0s
+✓ Best model saved (F1: 0.8664)
+Epoch 8/40 | TrainAcc: 0.8067 | Loss: 1.1467 | ValAcc: 0.8333 | F1: 0.8175 | Time: 61.5s
+Epoch 9/40 | TrainAcc: 0.8433 | Loss: 0.9964 | ValAcc: 0.8667 | F1: 0.8669 | Time: 59.2s
+✓ Best model saved (F1: 0.8669)
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 -0.18540868163108826
+Epoch 10/40 | TrainAcc: 0.8000 | Loss: 1.3211 | ValAcc: 0.8333 | F1: 0.8325 | Time: 59.3s
+Epoch 11/40 | TrainAcc: 0.8267 | Loss: 1.0719 | ValAcc: 0.8667 | F1: 0.8681 | Time: 59.4s
+✓ Best model saved (F1: 0.8681)
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 -0.7858518958091736
+Epoch 12/40 | TrainAcc: 0.8233 | Loss: 0.8806 | ValAcc: 0.8000 | F1: 0.7944 | Time: 59.3s
+Epoch 13/40 | TrainAcc: 0.7967 | Loss: 1.3170 | ValAcc: 0.8333 | F1: 0.8357 | Time: 59.3s
+Epoch 14/40 | TrainAcc: 0.8433 | Loss: 1.0101 | ValAcc: 0.8333 | F1: 0.8175 | Time: 59.2s
+Epoch 15/40 | TrainAcc: 0.8400 | Loss: 1.0275 | ValAcc: 0.9000 | F1: 0.9015 | Time: 59.2s
+✓ Best model saved (F1: 0.9015)
+Epoch 16/40 | TrainAcc: 0.8367 | Loss: 0.9948 | ValAcc: 0.8333 | F1: 0.8359 | Time: 59.3s
+Epoch 17/40 | TrainAcc: 0.8233 | Loss: 1.2879 | ValAcc: 0.8333 | F1: 0.8360 | Time: 59.3s
+Epoch 18/40 | TrainAcc: 0.8333 | Loss: 1.1832 | ValAcc: 0.8333 | F1: 0.8360 | Time: 59.2s
+Epoch 19/40 | TrainAcc: 0.7867 | Loss: 1.0981 | ValAcc: 0.8667 | F1: 0.8704 | Time: 59.2s
+Epoch 20/40 | TrainAcc: 0.8367 | Loss: 1.0055 | ValAcc: 0.8667 | F1: 0.8681 | Time: 59.3s
+Epoch 21/40 | TrainAcc: 0.7967 | Loss: 1.1736 | ValAcc: 0.8667 | F1: 0.8690 | Time: 59.3s
+Epoch 22/40 | TrainAcc: 0.8567 | Loss: 0.8941 | ValAcc: 0.8000 | F1: 0.7802 | Time: 59.4s
+
+Tensor Stats: -1.8779916763305664 2.873647928237915 0.6213889122009277
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 0.036466337740421295
+Epoch 23/40 | TrainAcc: 0.8433 | Loss: 0.9786 | ValAcc: 0.9000 | F1: 0.9019 | Time: 59.3s
+✓ Best model saved (F1: 0.9019)
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 -0.3353489637374878
+Epoch 24/40 | TrainAcc: 0.7967 | Loss: 1.2080 | ValAcc: 0.9000 | F1: 0.8993 | Time: 59.2s
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 -0.6361144781112671
+Epoch 25/40 | TrainAcc: 0.8167 | Loss: 0.9940 | ValAcc: 0.8333 | F1: 0.8325 | Time: 59.2s
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 -0.32184332609176636
+
+Tensor Stats: -1.8951891660690308 2.873647928237915 -0.011732342652976513
+Epoch 26/40 | TrainAcc: 0.8133 | Loss: 1.2864 | ValAcc: 0.8667 | F1: 0.8681 | Time: 59.2s
+Epoch 27/40 | TrainAcc: 0.8933 | Loss: 0.6594 | ValAcc: 0.8667 | F1: 0.8692 | Time: 59.3s
+
+Tensor Stats: -1.8779916763305664 2.0423057079315186 -0.48003095388412476
+Epoch 28/40 | TrainAcc: 0.8567 | Loss: 0.8012 | ValAcc: 0.8333 | F1: 0.8222 | Time: 59.2s
+Epoch 29/40 | TrainAcc: 0.7900 | Loss: 1.2924 | ValAcc: 0.8667 | F1: 0.8690 | Time: 59.2s
+Epoch 30/40 | TrainAcc: 0.8067 | Loss: 0.8732 | ValAcc: 0.8000 | F1: 0.7802 | Time: 59.2s
+Epoch 31/40 | TrainAcc: 0.8367 | Loss: 0.9249 | ValAcc: 0.8667 | F1: 0.8692 | Time: 59.2s
+
+Early stopping triggered.
+
+============================================================
+FINAL RESULTS
+============================================================
+              precision    recall  f1-score   support
+
+    Fighting     1.0000    0.9000    0.9474        10
+      Normal     0.7500    0.9000    0.8182        10
+    Shooting     0.8889    0.8000    0.8421        10
+
+    accuracy                         0.8667        30
+   macro avg     0.8796    0.8667    0.8692        30
+weighted avg     0.8796    0.8667    0.8692        30

@@ -17,7 +17,7 @@ from torchvision.models.video import (
 
 VIDEO_PATH = "../3dcnn/data/XD_violence_balanced/test/Shooting/Test_11_Shooting.mp4"
 
-MODEL_PATH = "best_r2plus1d.pth"
+MODEL_PATH = "./best_model.pth"
 
 NUM_FRAMES = 16
 

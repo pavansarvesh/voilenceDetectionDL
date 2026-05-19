@@ -11,9 +11,8 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dataset
-UCF3Class/
-UCF3Class_Balanced/
-UCF3Class_PartialBalanced/
+UCF*
+finalUCF*
 
 # VSCode
 .vscode/
